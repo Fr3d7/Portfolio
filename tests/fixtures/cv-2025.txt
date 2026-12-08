@@ -1,0 +1,65 @@
+                             Fredy Junior López Pérez
+                             INGENIERÍA EN SISTEMAS DE INFORMACIÓN · UMG
+
+                               +502 4510-6549       comando502@outlook.com              Guatemala
+                               linkedin.com/in/fredy-lopez-perez
+
+
+
+    S TA C K T É C N I C O
+Lenguajes                                         10                  17                    6                   8
+Python · Java · C++ · JavaScript ·                semestres           cursos y              plataformas de      niveles de inglés
+HTML/CSS                                          aprobados           certificaciones       formación
+
+Frameworks y arquitectura
+.NET 8 · ASP.NET Core · React · Clean              PERFIL PROFESIONAL
+Architecture
+                                                Tengo pensum cerrado en Ingeniería en Sistemas de Información en la UMG y
+Bases de datos
+                                                soy apasionado por la tecnología y el aprendizaje continuo. Me he formado en
+SQL · MySQL · Oracle
+                                                desarrollo de software (.NET 8, ASP.NET Core, React), bases de datos (SQL,
+Seguridad y redes
+                                                MySQL, Oracle), ciberseguridad y redes con Cisco. Me considero una persona
+Linux · Metasploit · Switching ·
+                                                proactiva, responsable y orientada al cumplimiento de metas. Me gusta
+Routing · Wireless
+                                                investigar, mantenerme en constante actualización, trabajar en equipo y
+    IDIOMAS                                     asumir nuevos retos con entusiasmo.
+Español                          Nativo
+                                                   FORMACIÓN ACADÉMICA
+Inglés                       Intermedio
+                                                Universidad Mariano Gálvez de Guatemala                                 2020 – 2025
+8 niveles aprobados en la UMG:                  Ingeniería en Sistemas de Información · Pensum cerrado
+Beginners 1–4 e Intermediate 1–4
+                                                Instituto Guatemalteco Israelí                                          2015 – 2017
+    COMPETENCIAS                                Perito Contador con Orientación en Computación
+  Análisis, diseño e implementación             Diploma en Mantenimiento y Reparación de Computadoras, Instalación de Software
+  de sistemas                                   e Introducción a Redes
+  Administración básica de bases de
+  datos                                            CERTIFICACIONES Y FORMACIÓN TÉCNICA
+  Soporte técnico y mantenimiento                  Ciberseguridad   Hacker Ético — Cisco
+  Buenas prácticas de desarrollo                                    Técnico en Seguridad Informática — Fundación Carlos Slim
+  Análisis de procesos                                              Hacking Ético 2025: Metasploit Framework — Udemy
+  Resolución de problemas
+                                                                    Introducción al Hacking · Hacking Web · Python Ofensivo ·
+  Pensamiento lógico y analítico                                    Introducción a Linux — hack4u
+  Trabajo en equipo
+  Creatividad, innovación y mejora                 Desarrollo       .NET 8: Arquitectura, Seguridad, Monitoreo y Documentación
+  continua                                                          de APIs — Udemy
+                                                                    React para Programadores ASP.NET Core | Clean Architecture —
+                                                                    Udemy
+                                                                    C++ · HTML y CSS — Azul School · C++ — Sololearn
+    REFERENCIAS
+                                                   Bases de datos   Administrador de Base de Datos — Fundación Carlos Slim
+                                    
+                                                                    SQL — Sololearn
+                  
+              
+                                                   Redes            Introducción a las Redes — Cisco
+                                                   CCNA v7 (3/3)    Switching, Routing y Wireless Essentials — Cisco
+              
+                                                                    Redes Empresariales, Seguridad y Automatización — Cisco
+                            
+              
+

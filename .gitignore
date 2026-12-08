@@ -1,0 +1,14 @@
+# Python / pytest
+__pycache__/
+.pytest_cache/
+
+# diferencias que genera la regresión visual cuando falla
+tests/blackbox/baseline/*.diff.png
+
+# Node
+node_modules/
+
+# sistema
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portafolio Fredy López</title>
+<meta name="description" content="Fredy López, desarrollador full stack y QA Automation en Guatemala. .NET, React, Go y pruebas automatizadas.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script>(function(){var d=document.documentElement,osrm=matchMedia('(prefers-reduced-motion: reduce)').matches,pref=null,gl=false;try{pref=localStorage.getItem('fl-motion')}catch(e){}var rm=pref==='off';if(osrm)d.classList.add('osrm');d.classList.add('js');try{var c=document.createElement('canvas');gl=!!(c.getContext('webgl2')||c.getContext('webgl'))}catch(e){}d.classList.add(rm?'static':'anim');if(gl&&!rm)d.classList.add('gl');window.__go=function(){d.classList.add('go')};setTimeout(window.__go,9000)})()</script>
+<style>
+/* VOICE occasion: a portfolio that plays like the product films he chose as reference, cinematic and exact
+   IDEA every project is a device floating in a night landscape; scroll is the camera
+   PICTURE three.js laptop over a moonscape, a laptop per project with its real screens, an exploded stack, Saturn with a belt of devices
+   COLOUR night black ground, warm white ink, signal red from the reference portrait, cool moonlight grey
+   TYPE Archivo expanded 800 for display + Inter for text
+   LAYOUT laptop: text column beside a sticky 3D stage; phone: stage above its text, every block full width */
+:root{color-scheme:dark;--bg:#07080a;--bg2:#0e1013;--card:#13161a;--ink:#f3f0ea;--soft:#d6d3cc;--mute:#a7a59f;--red:#ff4a2b;--line:rgba(243,240,234,.13)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Archivo,Inter,sans-serif;font-stretch:125%;font-weight:800;line-height:1.02;letter-spacing:-.025em;margin:0;text-wrap:balance}
+h2{font-size:clamp(36px,5.2vw,66px)}
+a{color:inherit}img{max-width:100%;height:auto;display:block}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+main{position:relative;z-index:1;overflow-x:clip}
+.band{position:relative;padding-block:clamp(56px,7vw,104px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--mute);max-width:58ch;font-size:17px;margin:16px 0 0}
+.pi{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px 60px;align-items:end}
+.pi .lede{margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;background:var(--ink);color:var(--bg);font:600 16px Inter,sans-serif;text-decoration:none;border:1px solid var(--ink);cursor:pointer;transition:background .3s,border-color .3s,color .3s}
+.btn:hover{background:var(--red);border-color:var(--red);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--ink)}
+.chips{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{border:1px solid var(--line);border-radius:999px;padding:5px 13px;font-size:14px}
+@media(max-width:860px){.pi{grid-template-columns:minmax(0,1fr)}}
+.anim .rv{opacity:0;transform:translateY(46px);transition:opacity .9s cubic-bezier(.16,1,.3,1),transform 1s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0s)}
+.anim .rv.in{opacity:1;transform:none}
+.static *,.static *::before,.static *::after{animation:none!important;transition:none!important}
+</style>
+</head>
+<body>
+
+<style>
+#pre{display:none;position:fixed;inset:0;z-index:100;background:var(--bg);padding:max(5vw,16px);transition:transform 1s cubic-bezier(.7,0,.2,1)}
+.js #pre{display:flex;flex-direction:column;justify-content:flex-end}
+.go #pre{transform:translateY(-101%)}
+#preN{font:800 clamp(90px,20vw,260px)/.85 Archivo,sans-serif;font-stretch:125%;letter-spacing:-.04em}
+#preN::after{content:"%";color:var(--red);font-size:.35em;vertical-align:top}
+.pre-l{display:flex;justify-content:space-between;gap:16px;color:var(--mute);margin-top:18px}
+.pre-bar{display:block;height:2px;background:var(--line);margin-top:14px}
+#preB{display:block;height:100%;background:var(--red);transform-origin:0 50%;transform:scaleX(0);transition:transform .25s}
+#bar{position:fixed;top:0;left:0;right:0;height:3px;background:var(--red);transform-origin:0 50%;transform:scaleX(0);z-index:60}
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(5vw,16px);pointer-events:none}
+.nav>*{pointer-events:auto}
+.logo,.nav .side{transition:opacity .35s,transform .55s cubic-bezier(.16,1,.3,1)}
+.nav.fold .logo,.nav.fold .side{opacity:0;transform:translateY(-160%);pointer-events:none}
+.pill{transition:gap .4s,padding .4s}
+.pill .pbtn{max-width:240px;overflow:hidden;white-space:nowrap;transition:max-width .55s cubic-bezier(.16,1,.3,1),padding .55s cubic-bezier(.16,1,.3,1),opacity .3s,background .25s}
+.nav.fold .pill{gap:0}
+.nav.fold .pill .mo,.nav.fold .pill .red{max-width:0;padding-inline:0;opacity:0;pointer-events:none}
+.nav.fold:focus-within .pill .mo,.nav.fold:focus-within .pill .red{max-width:240px;padding-inline:14px;opacity:1;pointer-events:auto}
+.logo{font:800 24px/1 Archivo,sans-serif;font-stretch:125%;text-decoration:none;mix-blend-mode:difference;color:#fff}
+.logo span{color:var(--red)}
+.pill{position:absolute;left:50%;transform:translateX(-50%);display:flex;gap:6px;padding:5px;border-radius:999px;background:rgba(20,22,26,.72);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.1)}
+.pbtn{display:inline-flex;align-items:center;gap:10px;min-height:40px;padding:0 16px 0 18px;border-radius:999px;border:0;background:#0c0d10;color:var(--ink);font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer;transition:background .25s}
+.pbtn:hover{background:#1c1f24}
+.pbtn i{width:7px;height:7px;border-radius:50%;background:var(--ink);transition:transform .3s}
+.pbtn[aria-expanded=true] i{transform:scale(1.6);background:var(--red)}
+.pbtn b{width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-size:15px;transition:transform .3s}
+.pbtn.red:hover b{transform:rotate(-45deg)}
+.nav .side{font-size:14px;color:var(--mute);text-decoration:none}
+.nav .side:hover{color:var(--ink)}
+.pbtn.mo{gap:9px;padding:0 14px}
+.pbtn.mo s{position:relative;width:30px;height:18px;border-radius:9px;background:#2a2d33;transition:background .3s}
+.pbtn.mo s::after{content:"";position:absolute;left:2px;top:2px;width:14px;height:14px;border-radius:50%;background:var(--ink);transition:transform .3s}
+.pbtn.mo[aria-pressed=true] s{background:var(--red)}
+.pbtn.mo[aria-pressed=true] s::after{transform:translateX(12px)}
+@media(max-width:860px){.pbtn.mo span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+.nav .side{white-space:nowrap}
+@media(max-width:560px){.pill{left:auto;right:10px;transform:none}.nav .side{display:none}.pbtn{padding:0 12px 0 14px;font-size:14px}.pbtn.mo{padding:0 10px}.logo{font-size:20px}}
+.menu{position:fixed;inset:0;z-index:48;background:var(--bg);display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px;padding:110px max(5vw,16px) 40px;overflow:auto;clip-path:circle(0 at 50% 32px);transition:clip-path .75s cubic-bezier(.7,0,.2,1),visibility 0s .75s;visibility:hidden}
+.menu.open{clip-path:circle(150% at 50% 32px);visibility:visible;transition:clip-path .75s cubic-bezier(.7,0,.2,1)}
+.menu nav{display:grid;align-content:start;gap:2px}
+.menu nav a{display:block;overflow:hidden;font:800 clamp(38px,6.6vw,92px)/1.02 Archivo,sans-serif;font-stretch:125%;letter-spacing:-.03em;text-decoration:none;color:var(--ink)}
+.menu nav a span{display:inline-block;transform:translateY(105%);transition:transform .7s cubic-bezier(.16,1,.3,1),color .25s}
+.menu.open nav a span{transform:none}
+.menu nav a span{transition:transform .7s cubic-bezier(.16,1,.3,1),color .25s,letter-spacing .4s}
+.menu nav a:hover span,.menu nav a:focus-visible span{color:var(--red);letter-spacing:-.01em;transform:translateX(18px)}
+.menu-side{display:grid;align-content:end;gap:18px;color:var(--soft)}
+.menu-side b{font:800 26px/1.1 Archivo,sans-serif;font-stretch:118%;color:var(--ink)}
+.menu-side ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.menu-side a{color:var(--ink)}
+@media(max-width:760px){.menu{grid-template-columns:minmax(0,1fr)}.menu-side{align-content:start}}
+</style>
+<div id="pre" aria-hidden="true"><b id="preN">0</b><div class="pre-l"><span>Fredy López, portafolio</span><span>Cargando escenas 3D</span></div><i class="pre-bar"><i id="preB"></i></i></div>
+<script>(function(){var n=0,e=document.getElementById('preN'),b=document.getElementById('preB');window.__pv=0;window.__set=function(v){if(v>window.__pv){window.__pv=v;e.textContent=Math.round(v);b.style.transform='scaleX('+(v/100)+')'}};window.__pi=setInterval(function(){n+=(25-n)*.06;window.__set(n)},80)})()</script>
+<div id="bar" aria-hidden="true"></div>
+<header class="nav" id="nav">
+  <a class="logo" href="#top" aria-label="Inicio">FL<span>.</span></a>
+  <div class="pill"><button class="pbtn mo" id="motionBtn" type="button" aria-pressed="true" title="Activar o desactivar animaciones"><s aria-hidden="true"></s><span>Animación</span></button><button class="pbtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menú <i aria-hidden="true"></i></button><a class="pbtn red" href="#contacto">Contacto <b aria-hidden="true">→</b></a></div>
+  <a class="side" href="https://github.com/Fr3d7" target="_blank" rel="noopener">GitHub ↗</a>
+</header>
+<div class="menu" id="menu" role="dialog" aria-label="Menú del sitio" aria-hidden="true">
+  <nav aria-label="Secciones"><a href="#sobre"><span>Sobre mí</span></a><a href="#proyectos"><span>Proyectos</span></a><a href="#habilidades"><span>Habilidades</span></a><a href="#logros"><span>Logros</span></a><a href="#contacto"><span>Contacto</span></a></nav>
+  <div class="menu-side"><b>¿Hablamos?</b><ul><li><a href="mailto:comando502@outlook.com">comando502@outlook.com</a></li><li><a href="https://www.linkedin.com/in/fredy-lopez-perez" target="_blank" rel="noopener">LinkedIn ↗</a> · <a href="https://github.com/Fr3d7" target="_blank" rel="noopener">GitHub ↗</a></li></ul></div>
+</div>
+
+<main>
+<style>
+.track{position:relative}
+.anim .track{height:470vh}
+.pin{position:relative;overflow:hidden}
+.anim .pin{position:sticky;top:0;height:100svh}
+#gl{display:none}
+.gl #gl{display:block;position:absolute;inset:0;width:100%;height:100%}
+.h3d{display:none}
+.anim:not(.gl) .h3d{display:block;position:absolute;inset:0;overflow:hidden;perspective:1100px;perspective-origin:50% 38%}
+.sky{position:absolute;inset:0;background:radial-gradient(ellipse 55% 40% at 52% 80%,rgba(255,74,43,.42),transparent 70%),radial-gradient(ellipse 90% 60% at 50% 100%,#1a0b08,transparent 70%)}
+.sky::before,.sky::after{content:"";position:absolute;inset:0;background-image:radial-gradient(1.3px 1.3px at 23px 41px,rgba(255,255,255,.85),transparent),radial-gradient(1px 1px at 141px 97px,rgba(255,255,255,.6),transparent),radial-gradient(1.1px 1.1px at 87px 173px,rgba(255,255,255,.7),transparent),radial-gradient(1px 1px at 199px 23px,rgba(255,255,255,.5),transparent);background-size:230px 210px;-webkit-mask-image:linear-gradient(#000 30%,transparent 70%);mask-image:linear-gradient(#000 30%,transparent 70%)}
+.sky::after{background-size:370px 330px;opacity:.7;transform:translate(60px,40px)}
+.moon{position:absolute;right:16%;top:15%;width:clamp(44px,6vw,90px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 34% 32%,#d4d9de,#6b727b 58%,#2b2f34 80%);box-shadow:0 0 60px rgba(170,182,194,.18)}
+.floor{position:absolute;left:-60%;right:-60%;bottom:-30%;height:80%;transform-origin:50% 100%;transform:rotateX(78deg);background-image:linear-gradient(rgba(170,182,194,.22) 1px,transparent 1px),linear-gradient(90deg,rgba(170,182,194,.22) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:linear-gradient(to top,#000 15%,transparent 80%);mask-image:linear-gradient(to top,#000 15%,transparent 80%);animation:floor 5s linear infinite}
+@keyframes floor{to{background-position:0 64px}}
+.hlap{position:absolute;left:66%;top:52%;width:min(50vw,700px);transform-origin:50% 30%;transform:translate(-50%,-30%);will-change:transform}
+.shade,.fadeout{display:none}
+.anim .shade{display:block;position:absolute;inset:0;pointer-events:none}
+.shade.l{background:linear-gradient(90deg,rgba(7,8,10,.82),rgba(7,8,10,.35) 38%,rgba(7,8,10,0) 60%)}
+.shade.r{background:linear-gradient(270deg,rgba(7,8,10,.82),rgba(7,8,10,.35) 38%,rgba(7,8,10,0) 60%);opacity:0}
+.tfin{display:none}
+.anim .tfin{display:grid;place-content:center;gap:18px;position:absolute;inset:0;z-index:1;opacity:0;pointer-events:none;padding:0 6vw;background:repeating-linear-gradient(0deg,rgba(0,0,0,.28) 0 1px,transparent 1px 4px),radial-gradient(ellipse at 50% 45%,#0a2b18,#020905 70%);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.tfin p{margin:0;white-space:nowrap;font-size:clamp(22px,4.1vw,62px);font-weight:700;line-height:1.1;color:#e9fff1;text-shadow:0 0 18px rgba(57,255,140,.55)}
+.tfin span{color:#39ff8c}
+.tfin i{display:inline-block;width:.55em;height:.95em;margin-left:.08em;vertical-align:-.12em;background:#39ff8c;box-shadow:0 0 18px #39ff8c;animation:blink 1.06s steps(1) infinite}
+.tfin small{min-height:1.4em;font-size:clamp(14px,1.6vw,22px);color:rgba(170,255,200,.8);text-shadow:0 0 10px rgba(57,255,140,.4)}
+@keyframes blink{50%{opacity:0}}
+@media(max-width:760px){.tfin p{white-space:normal;font-size:clamp(22px,7vw,40px)}}
+.anim .fadeout{display:block;position:absolute;inset:0;background:var(--bg);opacity:0;pointer-events:none}
+.st{position:relative;z-index:2}
+.anim .st{position:absolute;will-change:opacity,transform}
+.anim .st0{inset:0}
+.spin{position:relative;display:grid;place-items:center;width:clamp(96px,min(11vw,16vh),170px);aspect-ratio:1;border-radius:50%;text-decoration:none}
+.anim .spin{position:absolute;top:96px;left:max(5vw,16px)}
+.spin-r{position:absolute;inset:0}
+.spin svg{position:absolute;inset:0;width:100%;height:100%;animation:rot 18s linear infinite}
+.spin text{font:600 14.5px Inter,sans-serif;fill:var(--ink);letter-spacing:.04em}
+.spin img{width:64%;aspect-ratio:1;border-radius:50%;object-fit:cover;object-position:50% 22%;box-shadow:0 0 0 3px var(--bg),0 0 0 4px var(--red)}
+@keyframes rot{to{transform:rotate(360deg)}}
+.hero-txt{max-width:min(760px,62vw)}
+.anim .hero-txt{position:absolute;left:max(5vw,16px);bottom:clamp(24px,7vh,90px)}
+.name{font-size:clamp(58px,min(11.5vw,19vh),184px);line-height:.86;letter-spacing:-.045em}
+.ln{display:block;overflow:hidden;padding-bottom:.04em}
+.ln>span{display:inline-block}
+.name.live .ln{overflow:visible}
+.ln+.ln>span::after{content:".";color:var(--red)}
+.role{font-size:clamp(17px,1.45vw,20px);max-width:46ch;color:var(--soft);margin:20px 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hint{display:none}
+.anim .hint{display:flex;position:absolute;right:max(5vw,16px);bottom:clamp(36px,8vh,90px);align-items:center;gap:12px;color:var(--mute);font-size:14px}
+.hint i{width:24px;height:38px;border:1.5px solid var(--mute);border-radius:12px;position:relative}
+.hint i::after{content:"";position:absolute;left:50%;top:7px;width:3px;height:8px;margin-left:-1.5px;border-radius:2px;background:var(--red);animation:wheel 1.6s ease-in-out infinite}
+@keyframes wheel{50%{transform:translateY(10px);opacity:.2}}
+.st1,.st2{max-width:520px;padding-inline:max(5vw,16px)}
+.anim .st1{left:0;top:50%;margin-top:-170px}
+.anim .st2{right:0;top:50%;margin-top:-150px}
+.huge{display:block;font:800 clamp(110px,15vw,230px)/.82 Archivo,sans-serif;font-stretch:125%;letter-spacing:-.05em;color:var(--red)}
+.st1 h2,.st2 h2{font-size:clamp(30px,3.6vw,48px);margin:10px 0 16px}
+.st1 p,.st2 p{color:var(--soft);font-size:17px;margin:0 0 18px}
+.st3{text-align:center}
+.anim .st3{left:0;right:0;bottom:12vh}
+.st3 p{display:inline-block;font:800 clamp(24px,3.4vw,44px)/1.05 Archivo,sans-serif;font-stretch:125%;margin:0;padding:.35em .8em;border-radius:999px;background:rgba(7,8,10,.82)}
+.st3 span{display:block;margin-top:14px;font-size:28px;color:var(--red);animation:wheel 1.6s ease-in-out infinite}
+.dots{display:none}
+.anim .dots{display:grid;gap:10px;position:absolute;right:max(2.5vw,12px);top:50%;transform:translateY(-50%);list-style:none;margin:0;padding:0;z-index:3}
+.dots li{width:8px;height:8px;border-radius:50%;background:var(--line);transition:background .3s,transform .3s}
+.dots li.on{background:var(--red);transform:scale(1.4)}
+.static .pin{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:56px 64px;align-items:center;padding:110px max(5vw,16px) 64px;background:radial-gradient(circle at 80% 20%,#2a0f0a,transparent 60%)}
+.static .st0{grid-column:1;grid-row:1}
+.static .h3d{display:block;grid-column:2;grid-row:1;position:relative;height:clamp(320px,34vw,500px);border-radius:24px;overflow:hidden;perspective:1100px;perspective-origin:50% 38%;border:1px solid var(--line)}
+.static .hlap{left:50%;top:44%;width:86%}
+.static .st1,.static .st2{padding:0;max-width:none;align-self:start}
+.static .st1{grid-column:1;grid-row:2}.static .st2{grid-column:2;grid-row:2}
+.static .huge{font-size:clamp(70px,8vw,120px)}
+@media(max-width:860px){.static .pin{grid-template-columns:minmax(0,1fr)}.static .st0,.static .h3d,.static .st1,.static .st2{grid-column:1;grid-row:auto}.static .st0{order:1}.static .h3d{order:2;height:clamp(260px,70vw,420px)}.static .st1{order:3}.static .st2{order:4}}
+.static .st3,.static .dots{display:none}
+@media(max-width:760px){
+ .anim .spin{top:84px;width:104px}
+ .hero-txt{max-width:none}
+ .anim .hero-txt{right:16px;bottom:28px}
+ .name{font-size:clamp(58px,17vw,100px)}
+ .role{margin:14px 0 18px;font-size:16px}
+ .anim .hint{display:none}
+ .anim .st1,.anim .st2{left:0;right:0;top:auto;bottom:28px;margin-top:0;max-width:none}
+ .huge{font-size:clamp(96px,30vw,150px)}
+ .shade.l,.shade.r{background:linear-gradient(0deg,rgba(7,8,10,.92),rgba(7,8,10,.5) 38%,rgba(7,8,10,0) 58%)}
+ .anim .dots{display:none}
+ .hlap{width:86vw}
+}
+</style>
+<section class="track" id="top">
+  <div class="pin" id="pin">
+    <canvas id="gl" aria-hidden="true"></canvas>
+    <div class="h3d" aria-hidden="true"><div class="sky"></div><div class="moon"></div><div class="floor"></div>
+      <div class="hlap" id="hlap"><div class="lap" data-lap="hero"><div class="lap-rig"><div class="lap-base"><i class="lap-kb"></i><i class="lap-pad"></i><i class="lap-edge"></i></div><div class="lap-lid"><div class="lap-face"><div class="lap-scr" id="termSlot"></div></div><div class="lap-back"><b>FL</b></div></div></div><i class="lap-shadow"></i></div></div>
+    </div>
+    <div class="shade l" id="shL" aria-hidden="true"></div><div class="shade r" id="shR" aria-hidden="true"></div>
+    <div class="st st0">
+      <a class="spin mag" href="#sobre" aria-label="Sobre mí">
+        <span class="spin-r"><svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="cp0" d="M100,100 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0"/></defs><text><textPath href="#cp0" textLength="510"> Portafolio 2026 · Fredy López . </textPath></text></svg></span>
+        <img src="img/perfil-duo.jpg" alt="Retrato de Fredy López" width="420" height="444">
+      </a>
+      <div class="hero-txt">
+        <h1 class="name"><span class="ln"><span>Fredy</span></span><span class="ln"><span>López</span></span></h1>
+        <p class="role">Creador de Software, Construyo soluciones digitales escalables y centradas en el usuario.</p>
+        <div class="cta"><a class="btn mag" href="#proyectos">Ver proyectos</a><a class="btn ghost mag" href="#contacto">Contactar</a></div>
+      </div>
+      <div class="hint" aria-hidden="true"><i></i>Haz scroll</div>
+    </div>
+    <div class="st st1"><h2>Del diseño a la interfaz</h2><p>Construyo experiencias accesibles y perfectas para la web.</p></div>
+    <div class="st st2"><h2>Probado de punta a punta</h2><p>Automatizo pruebas unitarias, de API y de interfaz para que cada cambio llegue a producción sin sorpresas.</p></div>
+    <div class="st st3" aria-hidden="true"><p>Sigue bajando</p><span>↓</span></div>
+    <ol class="dots" id="dots" aria-hidden="true"><li class="on"></li><li></li><li></li><li></li></ol>
+    <div class="tfin" id="tfin" aria-hidden="true"><p><span>fredy@portafolio:~$</span> <b id="tfinCmd"></b><i></i></p><small id="tfinOut"></small></div>
+    <div class="fadeout" id="fadeout" aria-hidden="true"></div>
+  </div>
+</section>
+
+<style>
+.qk{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.qk a{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;align-items:center;padding:14px;border:1px solid var(--line);border-radius:18px;background:var(--card);text-decoration:none;transition:border-color .3s,transform .2s ease-out}
+.qk a:hover{border-color:var(--red)}
+.qk img,.qk svg{width:64px;height:64px;border-radius:12px;object-fit:cover;object-position:0 0}
+.qk b{display:block;font:700 18px/1.2 Archivo,sans-serif;font-stretch:112%}
+.qk small{display:block;color:var(--mute);font-size:14px;margin-top:4px}
+.proj{border-top:1px solid var(--line);overflow-x:clip}
+.pg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(32px,5vw,80px);align-items:start}
+.pg.rev .vis{order:-1}
+.ptxt h3{font-size:clamp(34px,4.2vw,56px)}
+.appicon{width:72px;height:72px;margin-bottom:22px;border-radius:18px}
+.big2{font-size:clamp(18px,1.6vw,21px);color:var(--soft);margin:18px 0 0}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:28px 0 0;padding:18px 0;border-block:1px solid var(--line)}
+.kpis dt{color:var(--mute);font-size:13px}
+.kpis dd{margin:2px 0 0;font:800 clamp(26px,2.8vw,38px)/1 Archivo,sans-serif;font-stretch:125%;white-space:nowrap}
+.feats{list-style:none;padding:0;margin:26px 0;display:grid;gap:12px}
+.feats li{padding-left:26px;position:relative;color:var(--soft)}
+.feats li b{color:var(--ink);font-weight:600}
+.feats li::before{content:"";position:absolute;left:0;top:.7em;width:14px;height:2px;background:var(--red)}
+.ptxt h4{font-size:20px;margin:34px 0 14px}
+.bars{display:grid;gap:8px}
+.bars div{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3em;align-items:center;gap:12px;font-size:14px}
+.bars span:first-child{color:var(--mute)}
+.bars i{display:block;height:12px;border-radius:6px;background:linear-gradient(90deg,var(--red),#ff8a5c);transform-origin:0 50%;transition:transform 1.2s cubic-bezier(.16,1,.3,1)}
+.bars.wait i{transform:scaleX(0)}
+.bars b{text-align:right;font-variant-numeric:tabular-nums}
+.tags{list-style:none;padding:0;margin:26px 0 24px;display:flex;flex-wrap:wrap;gap:8px}
+.tags li{background:var(--card);border-radius:8px;padding:5px 11px;font-size:14px;color:var(--soft)}
+.gh{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--red);margin-right:22px}
+.gh:hover{color:var(--red)}
+.vis{position:relative;align-self:stretch}
+.stick{position:sticky;top:10vh}
+.lap[data-lap]:not([data-lap=hero]){cursor:zoom-in}
+.lap-rig,.lap-rig *,.lap-shadow{pointer-events:none}
+.slot-ui{position:relative;z-index:2}
+.zoomb{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font:500 14px Inter,sans-serif;cursor:pointer;transition:background .25s,border-color .25s}
+.zoomb:hover{border-color:var(--red);background:rgba(255,74,43,.12)}
+.lap{position:relative;width:100%;aspect-ratio:1.3;perspective:1500px;perspective-origin:50% 16%;--ry:-24deg;--rx:-18deg;--open:6deg}
+.lap-rig{position:absolute;left:8%;width:84%;top:6%;aspect-ratio:1.54;transform-style:preserve-3d;transform:rotateX(var(--rx)) rotateY(var(--ry))}
+.lap-lid{position:absolute;inset:0;transform-origin:50% 100%;transform:rotateX(var(--open));transform-style:preserve-3d}
+.lap-face,.lap-back{position:absolute;inset:0;border-radius:14px 14px 6px 6px;-webkit-backface-visibility:hidden;backface-visibility:hidden;outline:1px solid transparent}
+.lap-face{background:#060708;padding:2.6% 2.6% 4.2%;box-shadow:inset 0 0 0 2px #3a3e45,0 0 0 1px #8b939c}
+.lap-scr{position:relative;height:100%;overflow:hidden;border-radius:3px;background:#000}
+.lap-scr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0;opacity:0;transition:opacity .6s}
+.lap-scr img.on{opacity:1}
+.lap-scr canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.lap-scr::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.05),transparent 34%);pointer-events:none}
+.lap-back{transform:rotateY(180deg);background:linear-gradient(135deg,#d3d8de,#8e969f);display:grid;place-items:center}
+.lap-back b{width:16%;aspect-ratio:1;border-radius:50%;background:var(--red);color:var(--bg);display:grid;place-items:center;font:800 clamp(12px,1.5vw,20px) Archivo,sans-serif}
+.lap-base{position:absolute;left:-3%;width:106%;top:100%;height:80%;transform-origin:50% 0;transform:rotateX(90deg);background:linear-gradient(180deg,#c9cfd6,#a3abb3);border-radius:4px 4px 18px 18px;transform-style:preserve-3d;outline:1px solid transparent;box-shadow:inset 0 0 0 1px rgba(255,255,255,.25)}
+.lap-kb{position:absolute;left:9%;right:9%;top:8%;height:48%;border-radius:8px;background:repeating-linear-gradient(90deg,transparent 0 6.2%,rgba(150,158,168,.55) 6.2% 7.14%),repeating-linear-gradient(180deg,#2c3036 0 15%,#1c1f23 15% 20%);box-shadow:inset 0 0 0 4px #b7bec6,inset 0 2px 10px rgba(0,0,0,.6)}
+.lap-pad{position:absolute;left:33%;right:33%;top:63%;height:30%;border-radius:8px;background:linear-gradient(180deg,#b6bdc5,#a2aab2);box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+.lap-edge{position:absolute;left:0;right:0;bottom:0;height:4%;transform-origin:50% 100%;transform:rotateX(-90deg);background:linear-gradient(90deg,#7d858e,#9aa2ab 50%,#7d858e);border-radius:0 0 8px 8px;outline:1px solid transparent}
+.lap-shadow{position:absolute;left:10%;right:10%;bottom:2%;height:18%;background:radial-gradient(closest-side,rgba(0,0,0,.8),transparent);pointer-events:none}
+.slot-ui{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:4px}
+.slot-ui ol{list-style:none;display:flex;gap:4px;padding:0;margin:0}
+.slot-ui ol button{width:30px;height:30px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.slot-ui ol button::before{content:"";width:22px;height:4px;border-radius:2px;background:var(--line);transition:background .3s}
+.slot-ui ol button[aria-current=true]::before{background:var(--red)}
+.cap{font-size:13px;color:var(--mute);margin:12px 0 0}
+@media(max-width:900px){.qk{grid-template-columns:minmax(0,1fr)}.pg{grid-template-columns:minmax(0,1fr)}.pg .vis,.pg.rev .vis{order:-1}.stick{position:relative;top:0}}
+@media(max-width:520px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.bars div{grid-template-columns:6.5em minmax(0,1fr) 2.6em}}
+</style>
+<section class="band about" id="sobre">
+  <div class="wrap ag">
+    <div>
+      <small class="eyebrow">01</small><h2>Sobre mí</h2>
+      <p class="bigp" id="aboutBig">Soy apasionado por la tecnología y el aprendizaje continuo. Me he formado en desarrollo de software, bases de datos, ciberseguridad y redes con Cisco. Me considero una persona proactiva, responsable y orientada al cumplimiento de metas. Me gusta investigar, mantenerme en constante actualización, trabajar en equipo y asumir nuevos retos con entusiasmo.</p>
+    </div>
+    <aside class="side"><div><h3>Formación</h3>
+      <ol class="tl">
+        <li><time>2020 – 2025</time><h3>Universidad Mariano Gálvez de Guatemala</h3><p>Ingeniería en Sistemas de Información y Ciencias de la Computación</p></li>
+        <li><time>2015 – 2017</time><h3>Instituto Guatemalteco Israelí</h3><p>Perito Contador con Orientación en Computación. Diploma en Mantenimiento y Reparación de Computadoras, Instalación de Software e Introducción a Redes.</p></li>
+      </ol>
+      </div></aside>
+  </div>
+</section>
+<section class="band" id="proyectos">
+  <div class="wrap">
+    <div class="pi"><div><small class="eyebrow">02</small><h2>Proyectos seleccionados</h2></div><p class="lede">Los siguientes proyectos son una muestra de mi experiencia creando software completo, con su código disponible en GitHub, además de desarrollos universitarios y una galería de capturas.</p></div>
+  </div>
+</section>
+
+<section class="band proj" id="p-tra">
+  <div class="wrap pg">
+    <div class="ptxt">
+      <img class="appicon" src="img/tr-icon.png" alt="" width="160" height="160">
+      <h3>Traductor para Windows</h3>
+      <p class="big2">Más que traducir palabras, interpreta la intención y el contexto real de cada mensaje. Potenciado por inteligencia artificial para refinar el sentido exacto, ofrece niveles de comprensión básico y avanzado respaldados por ejemplos prácticos de uso. Incorpora historial de sesiones para dar continuidad al trabajo, todo integrado en una aplicación nativa para Windows lista para ejecutarse sin instalación.</p>
+      <dl class="kpis"><div><dt>Pruebas</dt><dd>478</dd></div><div><dt>Motores de IA</dt><dd>3</dd></div><div><dt>Dependencias</dt><dd>0</dd></div><div><dt>Versión</dt><dd>1.5.1</dd></div></dl>
+      <ul class="feats">
+        <li><b>Traducción con contexto:</b> entiende modismos, quién habla, género y número.</li>
+        <li><b>Básico y avanzado:</b> cada frase como la dice un libro y como la dice la gente, con su registro.</li>
+        <li><b>Ejemplos con audio</b> por contexto, modo y gramática, que no se repiten.</li>
+        <li><b>Imágenes:</b> pegas una captura, lee el texto con el lector de Windows y lo traduce.</li>
+        <li><b>Dictado y voz,</b> español de Guatemala primero, historial con búsqueda y papelera.</li>
+        <li><b>Interfaz translúcida</b> en modo oscuro con actualización din&aacute;mica mediante la imagen astronómica del día por parte de la NASA.</li>
+      </ul>
+      <h4>Pruebas por herramienta</h4>
+      <div class="bars wait" id="bars">
+        <div><span>Playwright</span><i style="width:100%"></i><b>145</b></div>
+        <div><span>node:test</span><i style="width:72.4%"></i><b>105</b></div>
+        <div><span>Go testing</span><i style="width:71.7%"></i><b>104</b></div>
+        <div><span>pytest</span><i style="width:29.7%"></i><b>43</b></div>
+        <div><span>Cypress</span><i style="width:17.2%"></i><b>25</b></div>
+        <div><span>Selenium</span><i style="width:16.6%"></i><b>24</b></div>
+        <div><span>Katalon</span><i style="width:11.7%"></i><b>17</b></div>
+        <div><span>Appium</span><i style="width:10.3%"></i><b>15</b></div>
+      </div>
+      <ul class="tags"><li>Go 1.24</li><li>JavaScript</li><li>Win32 API</li><li>Ollama</li><li>Claude API</li><li>Python</li></ul>
+      <a class="gh" href="https://github.com/Fr3d7/traductor-windows" target="_blank" rel="noopener">Ver el repositorio ↗</a>
+    </div>
+    <div class="vis"><div class="stick">
+      <div class="lap" data-lap="tra"><div class="lap-rig"><div class="lap-base"><i class="lap-kb"></i><i class="lap-pad"></i><i class="lap-edge"></i></div><div class="lap-lid"><div class="lap-face"><div class="lap-scr"><img class="on" src="img/tr-traduccion.jpg" alt="Traducción con contexto" loading="lazy"><img src="img/tr-oscuro.jpg" alt="Modo oscuro" loading="lazy"><img src="img/tr-motores.jpg" alt="Ajustes: tres motores de IA" loading="lazy"><img src="img/tr-ejemplos.jpg" alt="Ejemplos de uso" loading="lazy"><img src="img/tr-basico.jpg" alt="Básico y avanzado" loading="lazy"></div></div><div class="lap-back"><b>FL</b></div></div></div><i class="lap-shadow"></i></div>
+      <div class="slot-ui"><ol data-dots="tra" aria-label="Pantallas del proyecto"></ol><p data-cap="tra" aria-live="polite"></p><button class="zoomb" type="button" data-zoom="tra">Ver en grande <span aria-hidden="true">⤢</span></button></div>
+      <p class="cap">Capturas reales del repositorio traductor-windows.</p>
+    </div></div>
+  </div>
+</section>
+
+<section class="band proj" id="p-jira">
+  <div class="wrap pg rev">
+    <div class="ptxt">
+      <h3>Gestor de proyectos tipo Jira</h3>
+      <p class="big2">Herramienta fullstack concebida para orquestar y brindar trazabilidad estratégica a iniciativas mediante administración de roles, épicas, historias y sprints, respaldada por una proyección cronológica tipo Gantt y un tablero Kanban. Desarrollada en el marco del curso de Ingeniería de Software, UMG 2025.</p>
+      <dl class="kpis"><div><dt>Vistas por proyecto</dt><dd>4</dd></div><div><dt>Estados de tarea</dt><dd>3</dd></div><div><dt>Capas</dt><dd>3</dd></div><div><dt>Año</dt><dd>2025</dd></div></dl>
+      <ul class="feats">
+        <li><b>Frontend en React:</b> registro e inicio de sesión, creación y edición de proyectos, cronograma Gantt y tablero Kanban con arrastrar y soltar.</li>
+        <li><b>API REST en ASP.NET Core</b> con Entity Framework Core, autenticación de usuarios, Swagger y CORS.</li>
+        <li><b>Base de datos SQL Server</b> normalizada con llaves primarias y foráneas, escrita en Transact-SQL.</li>
+        <li><b>Seguimiento:</b> resumen con épicas, historias, sprints, completadas, en curso y por vencer; cronograma por días, semanas, meses o trimestres.</li>
+        <li><b>Calidad:</b> pruebas con Jest y React Testing Library, integración continua en Jenkins y análisis con SonarQube.</li>
+      </ul>
+      <ul class="tags"><li>React</li><li>ASP.NET Core</li><li>EF Core</li><li>SQL Server</li><li>T-SQL</li><li>Jest</li><li>Jenkins</li><li>SonarQube</li></ul>
+      <a class="gh" href="https://github.com/Fr3d7/Proyecto_Ing_Sfotware_2025" target="_blank" rel="noopener">Proyecto y capturas ↗</a><a class="gh" href="https://github.com/Fr3d7/Backend-Proyecto-Final-Curso" target="_blank" rel="noopener">Backend ↗</a><a class="gh" href="https://github.com/Fr3d7/Frontend-Proyecto-Final-Curso" target="_blank" rel="noopener">Frontend ↗</a>
+    </div>
+    <div class="vis"><div class="stick">
+      <div class="lap" data-lap="jira"><div class="lap-rig"><div class="lap-base"><i class="lap-kb"></i><i class="lap-pad"></i><i class="lap-edge"></i></div><div class="lap-lid"><div class="lap-face"><div class="lap-scr"><img class="on" src="img/g-tablero.jpg" alt="Tablero Kanban" loading="lazy"><img src="img/g-resumen.jpg" alt="Resumen del proyecto" loading="lazy"><img src="img/g-proyectos.jpg" alt="Lista de proyectos" loading="lazy"><img src="img/g-epica.jpg" alt="Nueva épica" loading="lazy"><img src="img/g-historia.jpg" alt="Editar historia" loading="lazy"></div></div><div class="lap-back"><b>FL</b></div></div></div><i class="lap-shadow"></i></div>
+      <div class="slot-ui"><ol data-dots="jira" aria-label="Pantallas del proyecto"></ol><p data-cap="jira" aria-live="polite"></p><button class="zoomb" type="button" data-zoom="jira">Ver en grande <span aria-hidden="true">⤢</span></button></div>
+      <p class="cap">Capturas reales del repositorio Proyecto_Ing_Sfotware_2025.</p>
+    </div></div>
+  </div>
+</section>
+
+<style>
+.api{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px;margin-top:26px;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--card);font-size:14px}
+.api div{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding-bottom:6px}
+.api b{font-weight:600}.api span{color:var(--mute);font-variant-numeric:tabular-nums}
+@media(max-width:520px){.api{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band proj" id="p-shop">
+  <div class="wrap pg">
+    <div class="ptxt">
+      <h3>E‑commerce</h3>
+      <p class="big2">Plataforma de comercio electrónico concebida para optimizar el proceso de compra digital de principio a fin, integrada con gestión de catálogo, administración de inventario, carrito de compras y seguimiento de pedidos en una experiencia fluida y segura.</p>
+      <dl class="kpis"><div><dt>Endpoints</dt><dd id="kApi">35</dd></div><div><dt>Controladores</dt><dd id="kCtl">8</dd></div><div><dt>Componentes React</dt><dd>23</dd></div><div><dt>Capas</dt><dd>4</dd></div></dl>
+      <ul class="feats">
+        <li><b>API en .NET 7</b> con Clean Architecture (Api, Application, Domain, Infrastructure), CQRS con MediatR y Entity Framework Core.</li>
+        <li><b>Autenticación JWT con roles:</b> rutas públicas para el catálogo y el carrito, y rutas exclusivas para administradores.</li>
+        <li><b>Negocio completo:</b> productos con paginación, categorías, reseñas, carrito, pedidos, pagos con Stripe e imágenes en Cloudinary.</li>
+        <li><b>Frontend en React</b> con Redux Toolkit y Axios: catálogo con búsqueda y filtros, detalle, carrito y checkout por pasos.</li>
+        <li><b>Entrega:</b> documentación Swagger/OpenAPI, Dockerfile y configuración para desplegar el frontend en Netlify.</li>
+      </ul>
+      <div class="api" id="apiList" aria-label="Endpoints por controlador"></div>
+      <ul class="tags"><li>.NET 7</li><li>C#</li><li>MediatR</li><li>EF Core</li><li>React</li><li>Redux Toolkit</li><li>Stripe</li><li>Docker</li></ul>
+      <a class="gh" href="https://github.com/Fr3d7/Backen-Ecommerce-Seminario-De-Tecnologias" target="_blank" rel="noopener">Backend ↗</a><a class="gh" href="https://github.com/Fr3d7/frontend-Ecommerce-Seminario-De-Tecnologias" target="_blank" rel="noopener">Frontend ↗</a>
+    </div>
+    <div class="vis"><div class="stick">
+      <div class="lap" data-lap="shop"><div class="lap-rig"><div class="lap-base"><i class="lap-kb"></i><i class="lap-pad"></i><i class="lap-edge"></i></div><div class="lap-lid"><div class="lap-face"><div class="lap-scr"><img class="on" src="img/ec-catalogo.jpg" alt="Catálogo con precios y reseñas"><img src="img/ec-producto.jpg" alt="Detalle del producto: precio, stock y carrito" loading="lazy"><img src="img/ec-carrito.jpg" alt="Carrito y orden de compra" loading="lazy"><img src="img/ec-busqueda.jpg" alt="Búsqueda con filtro de precio y categorías" loading="lazy"><img src="img/ec-orden.jpg" alt="Confirmar orden: envío, impuesto y total" loading="lazy"><img src="img/ec-pago.jpg" alt="Pago con tarjeta" loading="lazy"><img src="img/ec-exito.jpg" alt="Orden completada" loading="lazy"></div></div><div class="lap-back"><b>FL</b></div></div></div><i class="lap-shadow"></i></div>
+      <div class="slot-ui"><ol data-dots="shop" aria-label="Pantallas del proyecto"></ol><p data-cap="shop" aria-live="polite"></p><button class="zoomb" type="button" data-zoom="shop">Ver en grande <span aria-hidden="true">⤢</span></button></div>
+      <p class="cap">Pantallas generadas con datos reales del repositorio: rutas de los controladores, código, estructura de carpetas y componentes.</p>
+    </div></div>
+  </div>
+</section>
+
+<style>
+.cintro{border-top:1px solid var(--line)}
+.uni{position:relative}
+.anim .uni{height:165vh}
+.uin{position:relative;height:88svh;overflow:hidden}
+.anim .uin{position:sticky;top:0;height:100svh}
+.ubg{position:absolute;inset:-60px;width:calc(100% + 120px);height:calc(100% + 120px);max-width:none;object-fit:cover;filter:blur(30px) brightness(.36) saturate(1.15)}
+.uwin{position:absolute;inset:0;overflow:hidden}
+.uwin img{width:100%;height:100%;object-fit:cover;will-change:transform}
+.uring{display:none}
+.anim .uring{display:block;position:absolute;left:50%;top:50%;width:300px;aspect-ratio:1;transform:translate(-50%,-50%);pointer-events:none}
+.uring svg{width:100%;height:100%;animation:rot 22s linear infinite}
+.uring text{font:600 9px Inter,sans-serif;fill:var(--ink);letter-spacing:.06em}
+.anim .ucap{opacity:0}
+.ucap{position:absolute;left:max(5vw,16px);bottom:clamp(24px,6vh,60px);max-width:min(560px,calc(100% - 32px));background:rgba(7,8,10,.8);border:1px solid var(--line);border-radius:18px;padding:22px 24px}
+.ucap h3{font-size:clamp(26px,3vw,40px);margin-bottom:10px}
+.ucap p{margin:0;color:var(--soft)}
+.ucap small{display:block;color:var(--red);font-weight:600;margin-bottom:8px;font-size:14px}
+</style>
+<section class="band cintro" id="carrera">
+  <div class="wrap">
+    <div class="pi"><h2>Proyectos Universitarios</h2><p class="lede">Prototipos funcionales basados en electrónica, sistemas embebidos e ingeniería colaborativa desarrollados en Universidad Mariano Gálvez de Guatemala. Explora cada solución a continuación.</p></div>
+  </div>
+</section>
+<section class="uni" id="u-robot"><div class="uin">
+  <div class="uwin"><img src="img/robot.jpg" alt="Robot móvil con Arduino, motores, ruedas y cableado" width="1400" height="1050" loading="lazy"></div>
+  <div class="uring" aria-hidden="true"><svg viewBox="0 0 200 200"><defs><path id="cp1" d="M100,100 m-92,0 a92,92 0 1,1 184,0 a92,92 0 1,1 -184,0"/></defs><text><textPath href="#cp1" textLength="575">Robert Lunar · Robótica · Arduino · Robert Lunar · Robótica · Arduino · </textPath></text></svg></div>
+  <div class="ucap"><small>Robótica</small><h3>Robert Lunar</h3><p>Prototipo de exploración autónoma gobernado por arquitectura embebida Arduino Uno, que incorpora locomoción diferencial 4WD, adquisición de telemetría mediante sensores y control cinemático en tiempo real.</p></div>
+</div></section>
+<section class="uni" id="u-inv"><div class="uin">
+  <div class="uwin"><img src="img/invernadero.jpg" alt="Prototipo de invernadero con Arduino, ventilador, sensores y pantalla LCD" width="1400" height="1050" loading="lazy"></div>
+  <div class="uring" aria-hidden="true"><svg viewBox="0 0 200 200"><defs><path id="cp2" d="M100,100 m-92,0 a92,92 0 1,1 184,0 a92,92 0 1,1 -184,0"/></defs><text><textPath href="#cp2" textLength="575">Simulación Invernadero · Arduino · Sensores · Simulación Invernadero · </textPath></text></svg></div>
+  <div class="ucap"><small>Electrónica</small><h3>Simulación Invernadero</h3><p>Sistema embebido de control climático a escala basado en Arduino, que mide temperatura y humedad en tiempo real, acciona la ventilación de forma automática según umbrales definidos y muestra el estado del ambiente en una pantalla LCD, dentro de un recinto transparente que replica las condiciones de un invernadero.</p></div>
+</div></section>
+<section class="uni" id="u-lon"><div class="uin">
+  <div class="uwin"><img src="img/londres.jpg" alt="Equipo junto a la maqueta iluminada de Londres con el Big Ben" width="1400" height="1050" loading="lazy"></div>
+  <div class="uring" aria-hidden="true"><svg viewBox="0 0 200 200"><defs><path id="cp3" d="M100,100 m-92,0 a92,92 0 1,1 184,0 a92,92 0 1,1 -184,0"/></defs><text><textPath href="#cp3" textLength="575">Londres · Big Ben · Trabajo en equipo · Londres · Big Ben · Maqueta · </textPath></text></svg></div>
+  <div class="ucap"><small>Trabajo en equipo</small><h3>Londres - Big Ben</h3><p>Maqueta interactiva de Londres que combina electrónica y mecánica: un puente levadizo que se abre y se cierra mediante sensores, un servomotor que sube y baja el reloj del Big Ben, edificios iluminados y una bandera hecha con LED de colores.</p></div>
+</div></section>
+
+<style>
+.gal{position:relative;border-top:1px solid var(--line);background:radial-gradient(ellipse 75% 50% at 50% 60%,#22100b,var(--bg) 72%)}
+.ghead{position:relative;z-index:2;max-width:1240px;margin:0 auto;padding:clamp(48px,6vw,84px) max(5vw,16px) 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 60px;align-items:end}
+.ghead .lede{margin:0}
+.ringv{position:relative;height:min(66svh,600px);min-height:400px;perspective:2400px;perspective-origin:50% -40%;overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+
+.ring-tilt{position:absolute;left:50%;top:44%;transform-style:preserve-3d;transform:rotateX(-7deg)}
+.ring-rot{transform-style:preserve-3d;transform:rotateY(var(--rot,0deg))}
+.ri{--w:clamp(150px,17vw,250px);position:absolute;left:calc(var(--w) / -2);top:calc(var(--w) / -3.2);width:var(--w);aspect-ratio:1.6;padding:0;border:0;border-radius:14px;overflow:hidden;background:#111;cursor:pointer;transform:rotateY(var(--a)) translateZ(var(--r,600px));box-shadow:0 0 0 1px rgba(255,255,255,.16)}
+.ri img{width:100%;height:100%;object-fit:cover;object-position:50% 0;pointer-events:none;display:block}
+.ri::after{content:"";position:absolute;inset:0;background:#07080a;opacity:var(--dim,0);pointer-events:none}
+.ri:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.ri.on{box-shadow:0 0 0 3px var(--red),0 30px 60px -20px rgba(255,74,43,.5)}
+.gfoot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 24px;max-width:1240px;margin:0 auto;padding:0 max(5vw,16px) clamp(40px,5vw,64px)}
+.gcap{margin:0;font:700 clamp(18px,2vw,24px)/1.2 Archivo,sans-serif;font-stretch:112%}
+.ghint{margin:0;color:var(--mute);font-size:14px}
+@media(max-width:760px){.ghead{grid-template-columns:minmax(0,1fr)}.ri{--w:118px}.ringv{perspective:1300px;height:46svh;min-height:300px}}
+</style>
+<section class="gal" id="galeria">
+  <div class="ghead"><h2>Galería en órbita</h2><p class="lede">Las capturas y fotos de mis proyectos giran en un anillo. Arrástralo para girarlo y toca cualquiera para verla en mayor detalle.</p></div>
+  <div class="ringv" id="ringv"><div class="ring-tilt"><div class="ring-rot" id="ringRot" role="list" aria-label="Galería de proyectos"></div></div></div>
+  <div class="gfoot"><p class="gcap" id="gcap" aria-live="polite"></p><p class="ghint">↔ Arrastra para girar · toca una imagen para ampliarla</p><button class="pause" type="button" id="gPause" aria-pressed="false">Pausar giro</button></div>
+</section>
+
+<style>
+
+@media(max-width:900px){.sk{grid-template-columns:minmax(0,1fr)}.anim .sk .layers>li{min-height:0}}
+</style>
+<style>
+.tech{background:#ecebe7;color:#111214;overflow:hidden}
+.eyebrow{display:block;font:700 14px/1 Inter,sans-serif;letter-spacing:.14em;color:var(--red);margin-bottom:14px}
+.tech .eyebrow{color:#e5391b}
+.skills{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);margin-top:clamp(40px,5vw,64px);padding-top:clamp(28px,3vw,40px);border-top:1.5px solid rgba(17,18,20,.18)}
+.skills h3{font-size:21px;margin-bottom:14px}
+.tech .chips li{border-color:rgba(17,18,20,.28);color:#111214}
+.tech .chips li:hover{color:#fff;border-color:#e5391b;background:#e5391b}
+.tech .lang{margin-top:0}
+.tech .lang div{border-color:rgba(17,18,20,.2)}
+.tech .lang span{color:#55575c}
+.tech .lang div:hover{border-color:#e5391b}
+.lstats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:36px}
+.lstats div{border:1px solid var(--line);border-radius:18px;padding:20px;background:var(--card);transition:transform .3s,border-color .3s}
+.lstats div:hover{transform:translateY(-4px);border-color:var(--red)}
+.lstats b{display:block;font:800 clamp(44px,5vw,64px)/1 Archivo,sans-serif;font-stretch:125%;color:var(--red)}
+.lstats span{display:block;color:var(--mute);font-size:14px;margin-top:8px}
+.sub{font-size:clamp(24px,2.6vw,32px);margin:clamp(44px,5vw,64px) 0 0}
+.about .side h3{margin-bottom:0}
+.about .tl{margin-top:22px}
+@media(max-width:900px){.skills{grid-template-columns:minmax(0,1fr)}.lstats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){.lstats{grid-template-columns:minmax(0,1fr)}}
+.tech .lede{color:#55575c}
+.menu-open{overflow:hidden}
+.tring{position:relative;height:min(50svh,440px);min-height:320px;margin-bottom:18px;perspective:var(--persp,3000px);perspective-origin:50% -12%;user-select:none;-webkit-user-select:none;touch-action:pan-y}
+
+.thub{position:absolute;left:50%;top:50%;transform:translate(-50%,-56%);margin:0;display:flex;align-items:center;gap:14px;pointer-events:none;color:#111214}
+.thub b{font:800 clamp(64px,8vw,120px)/.8 Archivo,sans-serif;font-stretch:125%;letter-spacing:-.04em;color:#e5391b}
+.thub span{font:600 clamp(15px,1.4vw,19px)/1.25 Inter,sans-serif;max-width:11em}
+.thub i{font-style:normal}
+.tring-tilt{position:absolute;left:50%;top:50%;transform-style:preserve-3d;transform:rotateX(-2deg)}
+.tring-rot{transform-style:preserve-3d;transform:rotateY(var(--rot,0deg))}
+.tw{position:absolute;left:0;top:0;transform-origin:0 0;height:1.8em;display:flex;align-items:center;transform:rotateY(var(--a)) translateZ(var(--r,560px)) translate(-50%,-50%);color:#111214;white-space:nowrap;opacity:var(--op,1);cursor:inherit}
+.tw.s1{font:800 clamp(20px,2.3vw,30px) Archivo,sans-serif;font-stretch:125%;letter-spacing:-.03em}
+.tw.s2{font:italic 400 clamp(22px,2.6vw,34px) Georgia,'Times New Roman',serif}
+.tw.s3{font:700 clamp(18px,2vw,26px) ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.04em}
+.tw.s4{font:600 clamp(20px,2.2vw,29px) Inter,sans-serif;letter-spacing:-.05em}
+.tw.s5{font:800 clamp(16px,1.7vw,22px) Archivo,sans-serif;font-stretch:62%;letter-spacing:.06em;text-transform:uppercase;border:3px solid currentColor;height:1.9em;padding:0 .5em}
+.tw{transition:color .35s,opacity .35s}
+.tw:hover{color:#e5391b}
+.tring.hl .tw{opacity:.12}
+.tring.hl .tw.hit{opacity:1;color:#e5391b}
+.tfoot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 24px}
+.tgroups{display:flex;flex-wrap:wrap;gap:8px}
+.tgroups button{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid #111214;background:transparent;color:#111214;font:600 15px Inter,sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:background .25s,color .25s,transform .25s}
+.tgroups button em{font-style:normal;font-size:13px;opacity:.6}
+.tgroups button:hover,.tgroups button:focus-visible,.tgroups button[aria-pressed=true]{background:#111214;color:#ecebe7;transform:translateY(-2px)}
+.tech .pause{border-color:rgba(17,18,20,.3);color:#111214}
+@media(max-width:760px){.tring{height:38svh;min-height:260px}.tw{transform:rotateY(var(--a)) translateZ(var(--r,300px)) scale(.62) translate(-50%,-50%)}}
+</style>
+
+<style>
+.certs{border-top:1px solid var(--line);background:var(--bg2)}
+.ch{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:end}
+.ch .lede{margin-top:14px}
+.cnum{display:flex;gap:clamp(18px,3vw,40px)}
+.cnum div{display:grid}
+.cnum b{font:800 clamp(40px,5vw,64px)/1 Archivo,sans-serif;font-stretch:125%;color:var(--red)}
+.cnum span{color:var(--mute);font-size:14px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:36px 0 8px}
+.tabs button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:background .25s,border-color .25s,color .25s}
+.tabs button em{font-style:normal;font-size:13px;color:var(--mute)}
+.tabs button:hover{border-color:var(--ink)}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tabs button[aria-pressed=true] em{color:var(--bg)}
+.cat{margin-top:36px}
+.cat[hidden]{display:none}
+.cat-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;padding-bottom:14px;border-bottom:2px solid var(--k)}
+.cat-h h3{font-size:clamp(24px,2.6vw,32px)}
+.cat-h b{color:var(--k);font-weight:600}
+.cat-h p{flex-basis:100%;margin:0;color:var(--mute)}
+.cards{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:14px}
+.cc{display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px;align-items:start;border:1px solid var(--line);border-radius:16px;padding:18px;background:var(--card);transition:transform .2s ease-out,border-color .3s}
+.cc:hover{border-color:var(--k)}
+.cc i{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;font:800 13px Archivo,sans-serif;font-style:normal;background:var(--k);color:var(--bg)}
+.cc b{display:block;font-weight:600;line-height:1.35}
+.cc small{display:block;color:var(--mute);font-size:14px;margin-top:4px}
+@media(max-width:760px){.ch{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<style>
+.about{border-top:1px solid var(--line)}
+.ag{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(32px,6vw,90px);align-items:start}
+.bigp{font:500 clamp(21px,2.3vw,30px)/1.4 Inter,sans-serif;margin:26px 0 0;letter-spacing:-.01em}
+.bigp span{color:#77756f;transition:color .35s}
+.bigp span.on{color:var(--ink)}
+.static .bigp span{color:var(--ink)}
+.side{display:grid;gap:26px;padding-top:6px}
+.side h3{font-size:21px;margin-bottom:12px}
+.side>p{color:var(--mute);margin:0;font-size:14px}
+@media(max-width:860px){.ag{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<style>
+.edu{border-top:1px solid var(--line)}
+.eg{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(36px,6vw,90px)}
+.tl{list-style:none;padding:0;margin:36px 0 0;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 34px 28px}
+.tl li::before{content:"";position:absolute;left:-8px;top:4px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--red)}
+.tl time{color:var(--red);font-weight:600;white-space:nowrap}
+.tl h3{font-size:clamp(20px,2vw,25px);margin:6px 0 8px}
+.tl p{color:var(--mute);margin:0}
+.lang{display:grid;gap:12px;margin-top:36px}
+.lang div{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.lang span{color:var(--mute);text-align:right}
+.est{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:28px}
+.est div{border:1px solid var(--line);border-radius:18px;padding:20px;background:var(--card)}
+.est b{display:block;font:800 clamp(44px,5vw,64px)/1 Archivo,sans-serif;font-stretch:125%;color:var(--red)}
+.est span{display:block;color:var(--mute);font-size:14px;margin-top:6px}
+@media(max-width:900px){.eg{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<style>
+.contact{background:#ff4a2b;color:var(--bg);overflow:hidden;isolation:isolate}
+.contact::before,.contact::after{content:"";position:absolute;z-index:-1;border-radius:50%;filter:blur(70px);pointer-events:none}
+.contact::before{width:70vmax;height:70vmax;right:-22vmax;top:-30vmax;background:radial-gradient(closest-side,#8b5cf6,rgba(139,92,246,.55) 55%,rgba(139,92,246,0))}
+.contact::after{width:60vmax;height:60vmax;left:-20vmax;bottom:-34vmax;background:radial-gradient(closest-side,#ff2f6d,rgba(255,47,109,.4) 55%,rgba(255,47,109,0))}
+.contact::before{transform:translate(var(--ax,0px),var(--ay,0px)) scale(var(--as,1))}
+.contact::after{transform:translate(var(--bx,0px),var(--by,0px)) scale(var(--bs,1))}
+.cglow{display:none}
+.anim .cglow{display:block;position:absolute;z-index:-1;left:0;top:0;width:44vmax;height:44vmax;border-radius:50%;pointer-events:none;background:radial-gradient(closest-side,rgba(139,92,246,.8),rgba(255,47,109,.42) 58%,rgba(255,47,109,0));filter:blur(46px);transform:translate(var(--gx,70vw),var(--gy,30vh)) translate(-50%,-50%)}
+.contact .eyebrow{color:var(--bg)}
+.contact h2{font-size:clamp(42px,6.4vw,96px);max-width:13ch}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end}
+@media(max-width:900px){.cgrid{grid-template-columns:minmax(0,1fr)}}
+.mr{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:38px}
+.mail{font:800 clamp(22px,3vw,42px)/1.1 Archivo,sans-serif;font-stretch:112%;text-decoration:none;overflow-wrap:anywhere;border-bottom:3px solid var(--bg)}
+.contact .btn{background:var(--bg);color:var(--ink);border-color:var(--bg)}
+.contact .btn:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#copied{font-weight:600}
+.cl{list-style:none;padding:0;margin:0;display:grid;border-top:2px solid var(--bg)}
+.cl li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 0;border-bottom:1px solid rgba(7,8,10,.25)}
+.cl span{font-size:14px;opacity:.75}
+.cl a,.cl b{font-weight:600;font-size:17px;overflow-wrap:anywhere}
+footer{background:var(--bg);padding:26px max(5vw,16px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;color:var(--mute);font-size:14px}
+.lb{position:fixed;inset:0;z-index:80;background:rgba(7,8,10,.95);display:grid;place-items:center;padding:56px max(4vw,16px) 24px}
+.lb[hidden]{display:none}
+.lb figure{margin:0;max-width:1200px;width:100%;transform-origin:var(--ox,50%) var(--oy,50%)}
+.lb.open figure{animation:zoomIn .55s cubic-bezier(.16,1,.3,1)}
+@keyframes zoomIn{from{transform:scale(.18);opacity:0}}
+.lb img{width:100%;max-height:78svh;object-fit:contain;border-radius:12px}
+.lb figcaption{margin-top:12px;color:var(--soft);text-align:center;font-weight:600}
+.lbx{position:absolute;top:12px;right:12px;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:26px;cursor:pointer}
+.lbn{position:absolute;top:50%;width:48px;height:48px;margin-top:-24px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:20px;cursor:pointer}
+.lbn.p{left:12px}.lbn.n{right:12px}
+</style>
+<section class="band tech" id="habilidades">
+  <div class="wrap pi"><div><small class="eyebrow">03</small><h2>Habilidades y herramientas</h2></div><p class="lede">No solo construyo software, también me aseguro de que funcione. Combino desarrollo con automatización de pruebas en un stack de 36 herramientas que va del código a producción.</p></div>
+  <div class="tring" id="tring"><div class="tring-tilt"><div class="tring-rot" id="tringRot" role="list" aria-label="Tecnologías"></div></div><p class="thub"><b id="tTotal">36</b><span>herramientas en <i id="tGroups">6</i> capas</span></p></div>
+  <div class="wrap tfoot"><div class="tgroups" id="tgroups" role="group" aria-label="Capas del stack"></div><button class="pause" type="button" id="tPause" aria-pressed="false">Pausar giro</button></div>
+  <div class="wrap skills"><div><h3>Competencias</h3><ul class="chips"><li>Análisis, diseño e implementación de sistemas</li><li>Administración básica de bases de datos</li><li>Soporte técnico y mantenimiento</li><li>Buenas prácticas de desarrollo</li><li>Análisis de procesos</li><li>Resolución de problemas</li><li>Pensamiento lógico y analítico</li><li>Trabajo en equipo</li><li>Creatividad, innovación y mejora continua</li></ul></div><div><h3>Idiomas</h3><div class="lang"><div><b>Español</b><span>Nativo</span></div><div><b>Inglés</b><span>Intermedio</span></div></div></div></div>
+</section>
+<section class="band certs" id="logros">
+  <div class="wrap">
+    <div class="pi"><div><small class="eyebrow">04</small><h2>Logros</h2></div><p class="lede">Cuento con una base académica sólida en Ingeniería en Sistemas, que amplío por mi cuenta con certificaciones en desarrollo, ciberseguridad y redes juntamente con formación continua en inglés.</p></div>
+    <div class="lstats">
+      <div><b>10</b><span>semestres aprobados de Ingeniería en Sistemas en UMG: pensum cerrado</span></div>
+      <div><b id="cTotal">17</b><span>cursos y certificaciones</span></div>
+      <div><b id="cPlat">6</b><span>plataformas de formación: Cisco, Fundación Carlos Slim, Udemy, hack4u, Azul School y Sololearn</span></div>
+      <div><b>8</b><span>niveles de inglés aprobados en UMG: Beginners 1–4 e Intermediate 1–4</span></div>
+    </div>
+    <h3 class="sub">Certificaciones por área</h3>
+    <div class="tabs" id="tabs" role="group" aria-label="Filtrar por categoría"></div>
+    <div id="cats"></div>
+  </div>
+</section>
+<section class="band contact" id="contacto"><div class="cglow" id="cglow" aria-hidden="true"></div>
+  <div class="wrap cgrid">
+    <div>
+    <small class="eyebrow">05 · Datos de contacto</small><h2>¿Tienes un proyecto o una vacante? Hablemos.</h2>
+    <div class="mr"><a class="mail" href="mailto:comando502@outlook.com">comando502@outlook.com</a><button class="btn mag" id="copy" type="button">Copiar correo</button><span id="copied" role="status"></span></div>
+    </div>
+    <ul class="cl">
+      <li><span>Teléfono</span><a href="tel:+50245106549">+502 4510-6549</a></li>
+      <li><span>WhatsApp</span><a href="https://wa.me/50245106549" target="_blank" rel="noopener">Escríbeme ↗</a></li>
+      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/fredy-lopez-perez" target="_blank" rel="noopener">fredy-lopez-perez ↗</a></li>
+      <li><span>GitHub</span><a href="https://github.com/Fr3d7" target="_blank" rel="noopener">Fr3d7 ↗</a></li>
+      <li><span>Ubicación</span><b>Guatemala</b></li>
+      <li><span>Referencias</span><b>Laborales, disponibles a solicitud</b></li>
+    </ul>
+  </div>
+</section>
+</main>
+<style>
+/* ---------- efectos al pasar el cursor ---------- */
+.pause{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font:500 14px Inter,sans-serif;cursor:pointer;transition:border-color .25s,background .25s}
+.pause:hover{border-color:var(--red);background:rgba(255,74,43,.1)}
+.static .pause{display:none}
+.spot{isolation:isolate}
+.lstats>div,.cc{position:relative}
+.spot::before{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(280px circle at var(--mx,50%) var(--my,50%),rgba(255,74,43,.2),transparent 62%);opacity:0;transition:opacity .35s;pointer-events:none;z-index:-1}
+.spot:hover::before{opacity:1}
+.qk a{overflow:hidden}
+.qk img,.qk svg{transition:transform .6s cubic-bezier(.16,1,.3,1)}
+.qk a:hover img,.qk a:hover svg{transform:scale(1.12) rotate(-3deg)}
+.qk b{transition:color .25s}.qk a:hover b{color:var(--red)}
+.chips li,.tags li{transition:background .25s,border-color .25s,color .25s,transform .25s}
+.chips li:hover,.tags li:hover{background:var(--red);border-color:var(--red);color:#fff;transform:translateY(-2px)}
+.feats li{transition:transform .3s,color .3s}.feats li::before{transition:width .3s}
+.feats li:hover{transform:translateX(6px);color:var(--ink)}.feats li:hover::before{width:20px}
+.kpis div{transition:transform .3s}.kpis div:hover{transform:translateY(-4px)}.kpis dd{transition:color .3s}.kpis div:hover dd{color:var(--red)}
+.gh{background:linear-gradient(var(--red),var(--red)) 0 100%/0 2px no-repeat;transition:background-size .4s,color .25s;text-decoration:none}
+.gh:hover{background-size:100% 2px;color:var(--red)}
+.ri img{transition:transform .7s cubic-bezier(.16,1,.3,1),filter .4s}
+.ri:hover img{transform:scale(1.1);filter:saturate(1.2)}
+.ri:hover{box-shadow:0 0 0 2px var(--ink),0 30px 60px -20px rgba(0,0,0,.8)}
+.tl li::before{transition:background .3s,transform .3s}
+.tl li:hover::before{background:var(--red);transform:scale(1.35)}
+.tl h3{transition:color .25s}.tl li:hover h3{color:var(--red)}
+.lang div{transition:padding .3s,border-color .3s}.lang div:hover{padding-left:10px;border-color:var(--red)}
+.est div{transition:transform .3s,border-color .3s}.est div:hover{transform:translateY(-4px);border-color:var(--red)}
+.cl li{transition:padding .3s,background .3s}.cl li:hover{padding-inline:12px;background:rgba(7,8,10,.08)}
+.ucap{transition:transform .5s cubic-bezier(.16,1,.3,1),border-color .3s}.ucap:hover{transform:translateY(-6px);border-color:var(--red)}
+.uwin img{transition:filter .5s}.uin:hover .uwin img{filter:saturate(1.15) brightness(1.05)}
+.name .ch{display:inline-block;transform-origin:50% 100%;transition:transform 1.15s cubic-bezier(.16,1,.3,1),opacity .9s,filter 1s;transition-delay:calc(var(--i,0) * 55ms + .05s)}
+.js:not(.go) .name .ch{transform:translateY(112%) rotate(9deg) scaleY(1.25);opacity:0;filter:blur(8px)}
+.name.live .ch{transition:none}
+.btn{position:relative;overflow:hidden;isolation:isolate}
+.btn::after{content:"";position:absolute;left:var(--bx,50%);top:var(--by,50%);width:0;height:0;border-radius:50%;background:var(--red);transform:translate(-50%,-50%);transition:width .5s cubic-bezier(.16,1,.3,1),height .5s cubic-bezier(.16,1,.3,1);z-index:-1}
+.btn:hover::after{width:260%;height:600%}
+.btn:hover{background:var(--ink);border-color:var(--red);color:#fff}
+.btn.ghost:hover{background:transparent}
+.lap-rig{transition:filter .4s}
+.lap[data-lap]:not([data-lap=hero]):hover .lap-rig{filter:drop-shadow(0 30px 60px rgba(255,74,43,.22))}
+</style>
+<footer><span>© 2026 Fredy López</span><span>HTML, CSS 3D y JavaScript</span></footer>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Imagen ampliada" hidden><button class="lbx" id="lbx" type="button" aria-label="Cerrar">×</button><button class="lbn p" id="lbp" type="button" aria-label="Imagen anterior">←</button><button class="lbn n" id="lbn" type="button" aria-label="Imagen siguiente">→</button><figure><img id="lbi" alt=""><figcaption id="lbc"></figcaption></figure></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/core.js"></script>
+<script src="js/screens.js"></script>
+<script src="js/hero-gl.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

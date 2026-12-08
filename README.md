@@ -68,6 +68,29 @@ Cada proyecto se muestra en su propia laptop 3D con **capturas reales** del repo
   </tr>
 </table>
 
+### Proyectos universitarios
+
+Prototipos funcionales de electrónica y sistemas embebidos, hechos en equipo en la Universidad Mariano Gálvez de Guatemala. En la página, cada foto se abre en un círculo que crece con el scroll y muestra su descripción.
+
+<table>
+  <tr>
+    <td width="33%"><img src="docs/capturas/robert-lunar.jpg" alt="Robert Lunar: robot explorador con Arduino"></td>
+    <td width="33%"><img src="docs/capturas/simulacion-invernadero.jpg" alt="Simulación Invernadero con Arduino"></td>
+    <td width="33%"><img src="docs/capturas/londres-big-ben.jpg" alt="Maqueta interactiva de Londres y el Big Ben"></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Robert Lunar</b> · Robótica<br>Prototipo de exploración autónoma con Arduino Uno: tracción diferencial 4WD, sensores de telemetría y control del movimiento en tiempo real.</td>
+    <td valign="top"><b>Simulación Invernadero</b> · Electrónica<br>Control climático a escala con Arduino: mide temperatura y humedad, enciende la ventilación sola según umbrales y muestra el estado en una pantalla LCD.</td>
+    <td valign="top"><b>Londres - Big Ben</b> · Trabajo en equipo<br>Maqueta interactiva: puente levadizo con sensores, reloj del Big Ben que sube y baja con un servomotor, edificios iluminados y una bandera de LED.</td>
+  </tr>
+</table>
+
+### Galería en órbita
+
+Las capturas y fotos de todos los proyectos giran en un anillo 3D. Se arrastra para girarlo y cada imagen se abre en grande.
+
+![Galería en órbita: anillo 3D con las capturas y fotos de los proyectos](docs/capturas/galeria.jpg)
+
 ### En el teléfono
 
 <div align="center">
@@ -86,6 +109,7 @@ Cada proyecto se muestra en su propia laptop 3D con **capturas reales** del repo
   - cambian cada 2 segundos y se detienen con el cursor encima;
   - botones para elegir pantalla;
   - ampliación a tamaño completo.
+- **Proyectos universitarios** (Robert Lunar, Simulación Invernadero y Londres - Big Ben): cada foto se abre en un círculo que crece con el scroll.
 - **Galería en órbita**: un anillo de capturas que gira solo, se arrastra y se pausa.
 - **Anillo de tecnologías**: 36 herramientas agrupadas en 6 capas (lenguajes, interfaz, API, datos, pruebas, entrega y seguridad). Al elegir una capa, sus herramientas giran al frente.
 - **17 certificaciones** filtrables por área: ciberseguridad, desarrollo, bases de datos y redes.
